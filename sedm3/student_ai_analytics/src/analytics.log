@@ -1,0 +1,65 @@
+[2026-05-18 15:27:49] [INFO] === Седмица 3 стартирана ===
+[2026-05-18 15:27:49] [INFO] LOW PERFORMANCE: Георги Димитров (ID=3) predicted='слаб' confidence=1.00 avg_score=34.3%
+[2026-05-18 15:27:49] [INFO] DROPOUT RISK [HIGH]: Георги Димитров (ID=3) attendance=0%
+[2026-05-18 15:27:49] [INFO] LOW PERFORMANCE: Десислава Ангелова (ID=6) predicted='слаб' confidence=1.00 avg_score=21.7%
+[2026-05-18 15:27:49] [INFO] DROPOUT RISK [HIGH]: Десислава Ангелова (ID=6) attendance=0%
+[2026-05-18 15:27:49] [INFO] LOW PERFORMANCE: Петър Николов (ID=9) predicted='слаб' confidence=1.00 avg_score=30.0%
+[2026-05-18 15:27:49] [INFO] DROPOUT RISK [HIGH]: Петър Николов (ID=9) attendance=0%
+[2026-05-18 15:27:49] [INFO] LOW PERFORMANCE: Анна Георгиева (ID=12) predicted='слаб' confidence=1.00 avg_score=13.3%
+[2026-05-18 15:27:49] [INFO] DROPOUT RISK [HIGH]: Анна Георгиева (ID=12) attendance=0%
+[2026-05-18 15:27:49] [INFO] LOW PERFORMANCE: Тодор Алексиев (ID=15) predicted='слаб' confidence=1.00 avg_score=32.3%
+[2026-05-18 15:27:49] [INFO] DROPOUT RISK [HIGH]: Тодор Алексиев (ID=15) attendance=0%
+[2026-05-18 15:27:49] [INFO] LOW PERFORMANCE: Ралица Димитрова (ID=18) predicted='слаб' confidence=1.00 avg_score=19.3%
+[2026-05-18 15:27:49] [INFO] DROPOUT RISK [HIGH]: Ралица Димитрова (ID=18) attendance=0%
+[2026-05-18 15:27:49] [INFO] LOW PERFORMANCE: Калоян Костадинов (ID=21) predicted='слаб' confidence=1.00 avg_score=25.0%
+[2026-05-18 15:27:49] [INFO] DROPOUT RISK [HIGH]: Калоян Костадинов (ID=21) attendance=0%
+[2026-05-18 15:27:49] [INFO] LOW PERFORMANCE: Мартин Алексиев (ID=27) predicted='слаб' confidence=1.00 avg_score=29.3%
+[2026-05-18 15:27:49] [INFO] DROPOUT RISK [HIGH]: Мартин Алексиев (ID=27) attendance=0%
+[2026-05-18 15:27:49] [INFO] LOW PERFORMANCE: Ивелин Тодоров (ID=31) predicted='слаб' confidence=0.88 avg_score=38.0%
+[2026-05-18 15:27:49] [INFO] DROPOUT RISK [HIGH]: Ивелин Тодоров (ID=31) attendance=0%
+[2026-05-18 15:27:49] [INFO] LOW PERFORMANCE: Филип Василев (ID=35) predicted='слаб' confidence=1.00 avg_score=14.3%
+[2026-05-18 15:27:49] [INFO] DROPOUT RISK [HIGH]: Филип Василев (ID=35) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Георги Димитров (ID=3) predicted='слаб' confidence=1.00 avg_score=34.3%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Георги Димитров (ID=3) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Десислава Ангелова (ID=6) predicted='слаб' confidence=1.00 avg_score=21.7%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Десислава Ангелова (ID=6) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Петър Николов (ID=9) predicted='слаб' confidence=1.00 avg_score=30.0%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Петър Николов (ID=9) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Анна Георгиева (ID=12) predicted='слаб' confidence=1.00 avg_score=13.3%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Анна Георгиева (ID=12) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Тодор Алексиев (ID=15) predicted='слаб' confidence=1.00 avg_score=32.3%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Тодор Алексиев (ID=15) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Ралица Димитрова (ID=18) predicted='слаб' confidence=1.00 avg_score=19.3%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Ралица Димитрова (ID=18) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Калоян Костадинов (ID=21) predicted='слаб' confidence=1.00 avg_score=25.0%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Калоян Костадинов (ID=21) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Ния Стоянова (ID=24) predicted='слаб' confidence=1.00 avg_score=42.7%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Мартин Алексиев (ID=27) predicted='слаб' confidence=1.00 avg_score=29.3%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Мартин Алексиев (ID=27) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Ивелин Тодоров (ID=31) predicted='слаб' confidence=1.00 avg_score=38.0%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Ивелин Тодоров (ID=31) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Филип Василев (ID=35) predicted='слаб' confidence=1.00 avg_score=14.3%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Филип Василев (ID=35) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Георги Димитров (ID=3) predicted='слаб' confidence=1.00 avg_score=34.3%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Георги Димитров (ID=3) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Десислава Ангелова (ID=6) predicted='слаб' confidence=1.00 avg_score=21.7%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Десислава Ангелова (ID=6) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Петър Николов (ID=9) predicted='слаб' confidence=1.00 avg_score=30.0%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Петър Николов (ID=9) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Анна Георгиева (ID=12) predicted='слаб' confidence=1.00 avg_score=13.3%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Анна Георгиева (ID=12) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Тодор Алексиев (ID=15) predicted='слаб' confidence=1.00 avg_score=32.3%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Тодор Алексиев (ID=15) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Ралица Димитрова (ID=18) predicted='слаб' confidence=1.00 avg_score=19.3%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Ралица Димитрова (ID=18) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Калоян Костадинов (ID=21) predicted='слаб' confidence=1.00 avg_score=25.0%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Калоян Костадинов (ID=21) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Ния Стоянова (ID=24) predicted='слаб' confidence=1.00 avg_score=42.7%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Мартин Алексиев (ID=27) predicted='слаб' confidence=1.00 avg_score=29.3%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Мартин Алексиев (ID=27) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Ивелин Тодоров (ID=31) predicted='слаб' confidence=1.00 avg_score=38.0%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Ивелин Тодоров (ID=31) attendance=0%
+[2026-05-18 15:27:57] [INFO] LOW PERFORMANCE: Филип Василев (ID=35) predicted='слаб' confidence=1.00 avg_score=14.3%
+[2026-05-18 15:27:57] [INFO] DROPOUT RISK [HIGH]: Филип Василев (ID=35) attendance=0%
+[2026-05-18 15:27:57] [INFO] === Седмица 3 завършена ===
+[2026-05-18 15:27:57] [INFO] Week3: ML model accuracy=0.8571, f1=0.8000, features={'test_average': 0.5, 'participation_rate': 0.5, 'avg_score': 0.0, 'attendance_rate': 0.0, 'homework_completion_rate': 0.0}

@@ -1,0 +1,13 @@
+{
+  "model_type": "ml",
+  "is_trained": true,
+  "feature_names": [
+    "avg_score",
+    "attendance_rate",
+    "homework_completion_rate",
+    "test_average",
+    "participation_rate"
+  ],
+  "threshold_excellent": 75,
+  "threshold_average": 50
+}
